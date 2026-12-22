@@ -1,0 +1,65 @@
+{
+  "description": "Fig. 5: thermal-ROI PSNR (dB) of the reconstructions of fire frames 00319 and 00178 at -6 dB, CBR 1/16 (models of the earlier training run, Sec. IV-A).",
+  "rows": [
+    {
+      "frame": "Fire/00178",
+      "scheme": "digital",
+      "snr": -6,
+      "thermal_roi_psnr": 23.461
+    },
+    {
+      "frame": "Fire/00178",
+      "scheme": "deepjscc",
+      "snr": -6,
+      "thermal_roi_psnr": 23.296
+    },
+    {
+      "frame": "Fire/00178",
+      "scheme": "swinjscc",
+      "snr": -6,
+      "thermal_roi_psnr": 24.401
+    },
+    {
+      "frame": "Fire/00178",
+      "scheme": "swinjscc_ft",
+      "snr": -6,
+      "thermal_roi_psnr": 25.447
+    },
+    {
+      "frame": "Fire/00178",
+      "scheme": "esg_sc",
+      "snr": -6,
+      "thermal_roi_psnr": 26.13
+    },
+    {
+      "frame": "Fire/00319",
+      "scheme": "digital",
+      "snr": -6,
+      "thermal_roi_psnr": 23.124
+    },
+    {
+      "frame": "Fire/00319",
+      "scheme": "deepjscc",
+      "snr": -6,
+      "thermal_roi_psnr": 23.104
+    },
+    {
+      "frame": "Fire/00319",
+      "scheme": "swinjscc",
+      "snr": -6,
+      "thermal_roi_psnr": 19.752
+    },
+    {
+      "frame": "Fire/00319",
+      "scheme": "swinjscc_ft",
+      "snr": -6,
+      "thermal_roi_psnr": 24.621
+    },
+    {
+      "frame": "Fire/00319",
+      "scheme": "esg_sc",
+      "snr": -6,
+      "thermal_roi_psnr": 24.767
+    }
+  ]
+}

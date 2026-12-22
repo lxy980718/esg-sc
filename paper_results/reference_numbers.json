@@ -1,0 +1,16 @@
+{
+  "description": "Reference numbers, Qwen2.5-VL-7B. uncompressed_visual_accuracy: visual accuracy (%) with the uncompressed RGB frame (footnote of Sec. I); no_image_accuracy: accuracy (fraction) of the visual and of all 34 questions without the image, i.e. with the question only (none) or with the RSD context only (rsd_only), measured by the companion RSD pipeline (footnote of Sec. I and the Digital results where no image arrives).",
+  "uncompressed_visual_accuracy": {
+    "estimate": 56.966001478196596,
+    "n_frames": 738
+  },
+  "no_image_accuracy": {
+    "all": {
+      "rsd_only": 0.4432089909134385
+    },
+    "visual": {
+      "none": 0.4488174427198818,
+      "rsd_only": 0.36585365853658536
+    }
+  }
+}

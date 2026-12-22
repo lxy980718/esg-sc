@@ -1,0 +1,133 @@
+{
+  "description": "Visual accuracy (%) with the RGB image only when both ends condition on an SNR offset (Fig. 7(a)), CBR 1/16. Keys SNR|offset -> scheme -> frame mean; gap: paired mean difference (pp) of ESG-SC minus SwinJSCC-FT.",
+  "accuracy": {
+    "-12|-3": {
+      "esg_sc": {
+        "estimate": 54.6809559004681,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 52.72850455777286,
+        "n_frames": 738
+      }
+    },
+    "-12|0": {
+      "esg_sc": {
+        "estimate": 54.91500369549149,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 53.45528455284553,
+        "n_frames": 738
+      }
+    },
+    "-12|3": {
+      "esg_sc": {
+        "estimate": 54.6809559004681,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 54.02192658290219,
+        "n_frames": 738
+      }
+    },
+    "-6|-3": {
+      "esg_sc": {
+        "estimate": 56.5779748706578,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 56.28849470312885,
+        "n_frames": 738
+      }
+    },
+    "-6|0": {
+      "esg_sc": {
+        "estimate": 57.243163340724315,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 56.48558758314855,
+        "n_frames": 738
+      }
+    },
+    "-6|3": {
+      "esg_sc": {
+        "estimate": 56.885932495688586,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 56.183789110618385,
+        "n_frames": 738
+      }
+    },
+    "0|-3": {
+      "esg_sc": {
+        "estimate": 57.889874353288974,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 57.80364621828037,
+        "n_frames": 738
+      }
+    },
+    "0|0": {
+      "esg_sc": {
+        "estimate": 57.914510963291455,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 57.42177876324218,
+        "n_frames": 738
+      }
+    },
+    "0|3": {
+      "esg_sc": {
+        "estimate": 57.902192658290225,
+        "n_frames": 738
+      },
+      "swinjscc_ft": {
+        "estimate": 57.30475486573047,
+        "n_frames": 738
+      }
+    }
+  },
+  "gap": {
+    "-12|-3": {
+      "estimate": 1.952451342695245,
+      "n_frames": 738
+    },
+    "-12|0": {
+      "estimate": 1.459719142645972,
+      "n_frames": 738
+    },
+    "-12|3": {
+      "estimate": 0.659029317565903,
+      "n_frames": 738
+    },
+    "-6|-3": {
+      "estimate": 0.2894801675289483,
+      "n_frames": 738
+    },
+    "-6|0": {
+      "estimate": 0.7575757575757576,
+      "n_frames": 738
+    },
+    "-6|3": {
+      "estimate": 0.7021433850702145,
+      "n_frames": 738
+    },
+    "0|-3": {
+      "estimate": 0.0862281350086228,
+      "n_frames": 738
+    },
+    "0|0": {
+      "estimate": 0.49273220004927315,
+      "n_frames": 738
+    },
+    "0|3": {
+      "estimate": 0.5974377925597436,
+      "n_frames": 738
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "description": "Visual accuracy gain (pp) of ESG-SC over SwinJSCC-FT at -12 dB, CBR 1/16, Qwen2.5-VL-7B (Table III). seeds_folds: SNR -> setting -> [paired mean difference, 95% interval low, high, frames]. fading: per-symbol fading with 4-branch MRC, channel -> SNR -> estimate and 95% interval.",
+  "seeds_folds": {
+    "-12": {
+      "seedA_visual": [
+        1.4843557526484357,
+        0.8930771125893082,
+        2.087952697708795,
+        738
+      ],
+      "seedB_visual": [
+        1.4843557526484352,
+        0.8992362650899235,
+        2.0633160877063315,
+        738
+      ],
+      "fold1_visual": [
+        1.855581127733027,
+        0.9205983889528196,
+        2.7761795166858456,
+        316
+      ],
+      "fold2_visual": [
+        1.2063765618267992,
+        0.39853511417492543,
+        2.014218009478673,
+        422
+      ]
+    }
+  },
+  "fading": {
+    "rician": {
+      "-12": {
+        "estimate": 1.9093372751909337,
+        "ci95": [
+          1.2811037201281104,
+          2.5498891352549884
+        ],
+        "n_frames": 738
+      }
+    },
+    "rayleigh": {
+      "-12": {
+        "estimate": 1.7307218526730719,
+        "ci95": [
+          1.1148066026114807,
+          2.3404779502340474
+        ],
+        "n_frames": 738
+      }
+    }
+  }
+}

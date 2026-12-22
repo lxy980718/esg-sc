@@ -1,0 +1,112 @@
+{
+  "table": [
+    {
+      "cond": "rgb",
+      "budget_kbit": "2.0",
+      "mean_kbit": 1.91379945799458,
+      "visual": 0.4329268292682926
+    },
+    {
+      "cond": "rgb",
+      "budget_kbit": "4.0",
+      "mean_kbit": 3.9483143631436315,
+      "visual": 0.4526977087952698
+    },
+    {
+      "cond": "rgb",
+      "budget_kbit": "8.0",
+      "mean_kbit": 7.906948509485095,
+      "visual": 0.5012318305001232
+    },
+    {
+      "cond": "rgb",
+      "budget_kbit": "16.0",
+      "mean_kbit": 15.80290514905149,
+      "visual": 0.5457625030795763
+    },
+    {
+      "cond": "rgb",
+      "budget_kbit": "32.0",
+      "mean_kbit": 31.498276422764228,
+      "visual": 0.5721236757822123
+    },
+    {
+      "cond": "rgb",
+      "budget_kbit": "64.0",
+      "mean_kbit": 62.561972899729,
+      "visual": 0.5829021926582902
+    },
+    {
+      "cond": "rgb",
+      "budget_kbit": "128.0",
+      "mean_kbit": 123.26959349593496,
+      "visual": 0.5818551367331856
+    },
+    {
+      "cond": "rgb",
+      "budget_kbit": "256.0",
+      "mean_kbit": 239.3199566395664,
+      "visual": 0.5812392214831239
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "2.0",
+      "mean_kbit": 1.8629016393442623,
+      "visual": 0.5001241927471436
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "4.0",
+      "mean_kbit": 3.9478130081300815,
+      "visual": 0.5152131066765213
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "8.0",
+      "mean_kbit": 7.911346883468835,
+      "visual": 0.537940379403794
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "16.0",
+      "mean_kbit": 15.810880758807588,
+      "visual": 0.5721236757822123
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "32.0",
+      "mean_kbit": 31.53337398373984,
+      "visual": 0.5974377925597438
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "64.0",
+      "mean_kbit": 62.58909214092141,
+      "visual": 0.600640551860064
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "128.0",
+      "mean_kbit": 123.40314092140922,
+      "visual": 0.5944198078344419
+    },
+    {
+      "cond": "proposed",
+      "budget_kbit": "256.0",
+      "mean_kbit": 239.40561246612467,
+      "visual": 0.5888149790588815
+    },
+    {
+      "cond": "none",
+      "budget_kbit": "full",
+      "mean_kbit": 0.0,
+      "visual": 0.4488174427198818
+    },
+    {
+      "cond": "rsd_only",
+      "budget_kbit": "full",
+      "mean_kbit": 0.08726016260162602,
+      "visual": 0.36585365853658536
+    }
+  ]
+}

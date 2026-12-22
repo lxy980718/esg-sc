@@ -1,0 +1,25 @@
+{
+  "description": "Qwen3-VL-8B at -12 dB, CBR 1/16 (Table I): gated_all = accuracy (%) of all 34 questions with the gated RSD context, img_visual = accuracy (%) of the 22 visual questions with the RGB image only. The ESG-SC and ESG-SC teacher rows were stored only as table rows rounded to 0.1 (columns: all 34 questions, 22 visual questions).",
+  "schemes": {
+    "digital": {
+      "gated_all": 51.71767894149529,
+      "img_visual": 36.15422517861543
+    },
+    "deepjscc": {
+      "gated_all": 60.65678303841862,
+      "img_visual": 48.82360187238236
+    },
+    "swinjscc": {
+      "gated_all": 60.04702694085765,
+      "img_visual": 46.17516629711752
+    },
+    "swinjscc_ft": {
+      "gated_all": 62.119400605770764,
+      "img_visual": 52.57452574525745
+    }
+  },
+  "table_rows_rounded": {
+    "esg_sc_teacher": "ESG-SC teacher & 62.9 & 53.6 \\\\",
+    "esg_sc": "ESG-SC & 63.0 & 53.8 \\\\"
+  }
+}

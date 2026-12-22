@@ -1,0 +1,41 @@
+{
+  "description": "PSNR gain (dB) of STP, ESG-SC minus w/o STP, averaged over seeds A and B within each frame, CBR 1/16 (Fig. 6(a)). Keys metric|SNR -> [mean, 95% interval low, high, frames]; psnr_thermal_roi: thermal ROI, psnr_prior: prior-defined regions.",
+  "gains": {
+    "psnr_thermal_roi|-12": [
+      0.8930901486988847,
+      0.840992472118959,
+      0.9441403345724906,
+      538
+    ],
+    "psnr_thermal_roi|-6": [
+      0.759932156133829,
+      0.7183028810408925,
+      0.800393215613383,
+      538
+    ],
+    "psnr_thermal_roi|0": [
+      0.7103085501858737,
+      0.6746888708178438,
+      0.7459870353159851,
+      538
+    ],
+    "psnr_prior|-12": [
+      0.9581424474187381,
+      0.8987122131931167,
+      1.0217405353728488,
+      523
+    ],
+    "psnr_prior|-6": [
+      0.8332390057361376,
+      0.795051362332696,
+      0.8705259799235179,
+      523
+    ],
+    "psnr_prior|0": [
+      0.7474923518164438,
+      0.7172771510516254,
+      0.7782201720841303,
+      523
+    ]
+  }
+}
